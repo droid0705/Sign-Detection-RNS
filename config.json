@@ -1,0 +1,6 @@
+{
+    "DESIGN_NAME": "NEW_CRTF_48",
+    "VERILOG_FILES": "dir::src/*.v",
+    "CLOCK_TREE_SYNTH": false,
+    "CLOCK_PORT": null
+}
